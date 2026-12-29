@@ -5,7 +5,6 @@ satu IP publik menggunakan NAT overload (PAT) di R1.
 
 Topologi dasar sama dengan Projek 4, ditambah router ISP
 dan satu server yang berperan sebagai server internet.
-File projek ini dibuat dengan Save As dari Projek 4.
 
 ## Topologi
 
